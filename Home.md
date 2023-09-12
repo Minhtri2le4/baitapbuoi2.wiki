@@ -3,7 +3,7 @@
 
   <head>
     <tittle></tittle>
-    <link rel="stylesheet" href=" style.css">
+    <!--<link rel="stylesheet" href=" style.css">-->
   </head>
   <body background="https://allimages.sgp1.digitaloceanspaces.com/tipeduvn/2022/09/1662058132_669_Top-hinh-nen-game-dep-chat-luong-full-HD-khong.jpg">
     <center>
